@@ -1,4 +1,3 @@
-## Installation
 SwiLex is distributed as a Swift Package using [SPM](https://swift.org/package-manager/).
 
 To install SwiLex, add the following line to the `dependencies` list in your `Package.swift`:
