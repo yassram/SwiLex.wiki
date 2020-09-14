@@ -1,0 +1,1 @@
+A mistake? A bug? Please report it by <a href="https://github.com/yassram/SwiLex/issues/new">opening an issue</a> or via <a href="https://twitter.com/ramsserio">twitter</a>.
