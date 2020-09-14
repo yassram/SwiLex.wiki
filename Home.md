@@ -20,3 +20,13 @@ In computer science a Lexer or a tokenizer is a program that converts a sequence
 SwiLex is a universal lexer which means that you can use it to build *any* lexer only by defining your tokens in a swift enum (in few lines of code). 
 
 *And soon with **SwiParse** it will allow to build a full Parser.*
+
+
+## Features
+- [x] Tokens defined using only a simple `SwiLexable` enum.
+- [x] Support conditional tokens with custom modes.
+- [x] Support actions on each match by implementing the `onLex(raw: Substring)` function.
+- [x] Errors with line number and the issue's substring.
+- [ ] Add detailed documentation with more examples.
+- [ ] Support Cocoapods and Carthage.
+- [ ] 🔥 Create **SwiParse**, a tool that can be linked to **SwiLex** to generate a full parser. *(in progress ...)* 🔥
